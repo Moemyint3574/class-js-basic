@@ -109,3 +109,20 @@ addItemBtn.addEventListener('click', () => {
 // ==================================================
 const sizeBtns = document.querySelectorAll('.size-btn');
 const sizeResult = document.getElementById('size-result');
+
+for (let i = 0; i < sizeBtns.length; i++) {
+
+    sizeBtns[i].addEventListener("click", () => {
+
+        for (let j = 0; j < sizeBtns.length; j++) {
+            sizeBtns[j].classList.remove("is-active");
+        }
+
+        sizeBtns[i].classList.add("is-active");
+
+        sizeResult.textContent =
+            `選択中のサイズ：${sizeBtns[i].textContent}`;
+
+    });
+
+}

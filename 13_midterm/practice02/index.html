@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>13_中間総合演習（後半）</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/main.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>中間総合演習：後半（単元6〜7）</h1>
+
+        <!-- 課題6：今日のランチ抽選（Math.random / Math.floor） -->
+        <section class="demo-box">
+            <h2>今日のランチ抽選</h2>
+            <p id="lunch-result" class="result-box">ボタンを押して決めよう</p>
+            <button type="button" id="lunch-btn" class="action-btn">ランチを決める</button>
+        </section>
+
+        <!-- 課題7：連続重複防止テーマカラー切替（while文） -->
+        <section id="theme-box" class="demo-box theme-box">
+            <h2>背景テーマ切り替え（連続重複なし）</h2>
+            <p id="theme-name" class="status-text">現在のテーマ：標準</p>
+            <button type="button" id="theme-btn" class="sub-btn">テーマを切り替える</button>
+        </section>
+
+        <!-- 課題8：重複なし景品ガチャ（splice） -->
+        <section class="demo-box">
+            <h2>限定景品ガチャ（なくなり次第終了）</h2>
+            <p id="gacha-result" class="result-box">何が当たるかな</p>
+            <p id="gacha-remaining" class="sub-text">残りの景品：4個</p>
+            <button type="button" id="gacha-btn" class="action-btn">ガチャを引く</button>
+        </section>
+
+        <!-- 課題9：割引価格シミュレーター（引数とreturn） -->
+        <section class="demo-box">
+            <h2>セール割引シミュレーター（関数・戻り値）</h2>
+            <p id="discount-result" class="result-box">商品を選択してください</p>
+            <div class="btn-group">
+                <button type="button" id="item-a-btn" class="action-btn">スニーカー（10,000円 / 20%OFF）</button>
+                <button type="button" id="item-b-btn" class="action-btn">ジャケット（15,000円 / 30%OFF）</button>
+            </div>
+        </section>
+
+        <!-- 課題10：映画館チケット料金計算（複数条件・複数引数・UI制御の関数化） -->
+        <section class="demo-box">
+            <h2>映画チケット料金シミュレーター（総合）</h2>
+            <div class="btn-group">
+                <button type="button" class="ticket-type-btn">一般（1,800円）</button>
+                <button type="button" class="ticket-type-btn">大学生（1,500円）</button>
+                <button type="button" class="ticket-type-btn">高校生以下（1,000円）</button>
+            </div>
+            <div class="ticket-controls">
+                <button type="button" id="late-show-btn" class="toggle-btn">レイトショー割引（20%OFF）：OFF</button>
+                <div class="counter-row">
+                    <button type="button" id="ticket-minus" class="sub-btn">−</button>
+                    <span id="ticket-count" class="count-num">1</span><span>枚</span>
+                    <button type="button" id="ticket-plus" class="sub-btn">＋</button>
+                </div>
+            </div>
+            <p id="ticket-total" class="result-box">合計：1800円</p>
+        </section>
+    </div>
+</body>
+</html>
