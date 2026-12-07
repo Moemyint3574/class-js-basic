@@ -146,7 +146,7 @@ const updateTicketView = () => {
 
 for (let i = 0; i < ticketTypeBtns.length; i++) {
 
-    ticketTypeBtns[i].addEventListener("click", function () {
+    ticketTypeBtns[i].addEventListener("click", () => {
 
         ticketIndex = i;
 
@@ -156,7 +156,7 @@ for (let i = 0; i < ticketTypeBtns.length; i++) {
 
 }
 
-lateShowBtn.addEventListener("click", function () {
+lateShowBtn.addEventListener("click", () => {
 
     isLateShow = !isLateShow;
 
@@ -172,7 +172,7 @@ lateShowBtn.addEventListener("click", function () {
 
 });
 
-ticketPlus.addEventListener("click", function () {
+ticketPlus.addEventListener("click", () => {
 
     if (ticketCount < 6) {
         ticketCount++;
@@ -182,7 +182,7 @@ ticketPlus.addEventListener("click", function () {
 
 });
 
-ticketMinus.addEventListener("click", function () {
+ticketMinus.addEventListener("click", () => {
 
     if (ticketCount > 1) {
         ticketCount--;
