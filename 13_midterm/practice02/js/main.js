@@ -85,6 +85,11 @@ const calcDiscountPrice = (price, rate) => {
     return Math.floor(discountPrice);
 };
 
+// d lo myo ll yay lo ya dl
+// const calcDiscountPrice = (price, rate) => {
+//     return Math.floor(price * (100 - rate) / 100);
+// };
+
 itemABtn.addEventListener('click', () => {
     const result = calcDiscountPrice(10000, 20);
     discountResult.textContent = `割引後価格：${result}円`;
@@ -97,7 +102,7 @@ itemBBtn.addEventListener('click', () => {
 // ==================================================
 // 【課題10】映画チケット料金シミュレーター（単元7：総合）
 // ==================================================
-
+//dr a khat sone pl** 正解 ko pyan kyi yan**
 const ticketTypeBtns = document.querySelectorAll(".ticket-type-btn");
 const lateShowBtn = document.querySelector("#late-show-btn");
 const ticketMinus = document.querySelector("#ticket-minus");
@@ -163,9 +168,9 @@ lateShowBtn.addEventListener("click", () => {
     lateShowBtn.classList.toggle("is-on");
 
     if (isLateShow === true) {
-        lateShowBtn.textContent = "ON";
+        lateShowBtn.textContent = 'レイトショー割引（20%OFF）：ON';
     } else {
-        lateShowBtn.textContent = "OFF";
+        lateShowBtn.textContent = 'レイトショー割引（20%OFF）：OFF';
     }
 
     updateTicketView();

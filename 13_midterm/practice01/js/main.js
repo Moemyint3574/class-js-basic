@@ -79,6 +79,7 @@ togglePwBtn.addEventListener('click', () => {
 // ==================================================
 // 【課題4】持ち物リストの追加・表示（単元5：配列とfor文）
 // ==================================================
+//一番難しい問題です。
 const itemInput = document.getElementById('item-input');
 const addItemBtn = document.getElementById('add-item-btn');
 const itemList = document.getElementById('item-list');
@@ -94,12 +95,10 @@ addItemBtn.addEventListener('click', () => {
 
         let listHtml = '';
 
-        // 2. 配列の要素数だけループして <li> タグを繋げていく
         for (let i = 0; i < items.length; i++) {
             listHtml += `<li>${items[i]}</li>`;
         }
 
-        // 3. 完成したHTML文字列を ul 要素に流し込む
         itemList.innerHTML = listHtml;
     }
 });
